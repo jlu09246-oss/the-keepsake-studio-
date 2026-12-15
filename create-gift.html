@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Create Your Gift | The Keepsake Studio</title>
+  <meta name="description" content="Build your own gift box: choose the box, fill it, add a message and pick the wrapping.">
+  <meta name="theme-color" content="#4A2D20">
+  <link rel="icon" type="image/png" href="assets/logo/favicon.png">
+
+  <!-- External stylesheet: the same file is used by all five pages -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- External JavaScript: "defer" waits until the HTML has been read -->
+  <script src="js/script.js" defer></script>
+</head>
+<body data-page="create">
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ========== ANNOUNCEMENT BAR ========== -->
+  <p class="announcement">
+    <span class="announcement__extra">A little something special, just for you.</span>
+    <a href="shop.html">Free shipping on orders above ₹999</a>
+  </p>
+
+  <!-- ========== HEADER AND NAVIGATION ========== -->
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <!-- Logo in the left corner, brand name and tagline beside it -->
+      <a class="brand" href="index.html" aria-label="The Keepsake Studio, home">
+        <img src="assets/logo/logo-mark.png" alt="" width="475" height="338">
+        <span class="brand__text">
+          <span class="brand__name">The Keepsake Studio</span>
+          <span class="brand__tagline">Made personal, kept forever.</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop All</a>
+        <a href="collections.html">Collections</a>
+        <a href="create-gift.html" aria-current="page">Create Your Gift</a>
+        <a href="about.html">About Us</a>
+      </nav>
+
+      <div class="site-header__icons">
+        <button class="icon-button" type="button" data-action="open-search" aria-label="Search gifts">
+          <img src="assets/icons/search.svg" alt="" width="24" height="24">
+        </button>
+        <button class="icon-button" type="button" data-action="open-wishlist" aria-label="Open wishlist">
+          <img src="assets/icons/heart.svg" alt="" width="24" height="24">
+          <span class="count" data-count="wishlist" hidden>0</span>
+        </button>
+        <button class="icon-button" type="button" data-action="open-bag" aria-label="Open shopping bag">
+          <img src="assets/icons/bag.svg" alt="" width="24" height="24">
+          <span class="count" data-count="bag" hidden>0</span>
+        </button>
+        <button class="icon-button menu-toggle" type="button" data-action="toggle-menu" aria-expanded="false" aria-controls="main-nav" aria-label="Open menu">
+          <img src="assets/icons/menu.svg" alt="" width="24" height="24">
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+
+    <header class="page-head page-head--center container">
+      <h1>Create Something Personal.</h1>
+      <p class="lead">Because the best gifts are the ones made with someone special in mind.</p>
+    </header>
+
+    <!-- ========== GIFT BUILDER ==========
+         The five steps are below. script.js shows one at a time,
+         fills in the choices and keeps the total up to date. -->
+    <div class="container builder" id="gift-builder">
+      <ol class="progress" aria-label="Gift progress">
+        <li><button type="button" data-action="go-to-step" data-step="1"><span>1</span>Box</button></li>
+        <li><button type="button" data-action="go-to-step" data-step="2"><span>2</span>Products</button></li>
+        <li><button type="button" data-action="go-to-step" data-step="3"><span>3</span>Personalise</button></li>
+        <li><button type="button" data-action="go-to-step" data-step="4"><span>4</span>Wrapping</button></li>
+        <li><button type="button" data-action="go-to-step" data-step="5"><span>5</span>Summary</button></li>
+      </ol>
+
+      <div class="builder__layout">
+        <form class="builder__main" id="builder-form" novalidate>
+
+          <!-- STEP 1: CHOOSE YOUR BOX -->
+          <section class="builder-step" data-step="1" aria-labelledby="step-1-title">
+            <h2 id="step-1-title" tabindex="-1">Choose your box</h2>
+            <p>Start with the size. You can change it later.</p>
+            <div class="option-grid" id="box-options"></div>
+          </section>
+
+          <!-- STEP 2: SELECT YOUR PRODUCTS -->
+          <section class="builder-step" data-step="2" aria-labelledby="step-2-title" hidden>
+            <h2 id="step-2-title" tabindex="-1">Select your products</h2>
+            <p id="box-space" aria-live="polite"></p>
+            <div class="item-grid" id="item-options"></div>
+          </section>
+
+          <!-- STEP 3: PERSONALISE YOUR GIFT -->
+          <section class="builder-step" data-step="3" aria-labelledby="step-3-title" hidden>
+            <h2 id="step-3-title" tabindex="-1">Personalise your gift</h2>
+            <p>The gift tag updates as you type.</p>
+            <div class="form-grid">
+              <div class="field">
+                <label for="gift-recipient">Recipient’s name</label>
+                <input type="text" id="gift-recipient" name="recipient" maxlength="30" autocomplete="off" required aria-describedby="gift-recipient-error">
+                <p class="field-error" id="gift-recipient-error" role="alert"></p>
+              </div>
+              <div class="field">
+                <label for="gift-occasion">Occasion <span class="optional">(optional)</span></label>
+                <select id="gift-occasion" name="occasion">
+                  <option value="">No occasion, just because</option>
+                  <option>Birthday</option>
+                  <option>Anniversary</option>
+                  <option>Wedding</option>
+                  <option>Thank you</option>
+                  <option>Festive wishes</option>
+                  <option>New baby</option>
+                  <option>Get well soon</option>
+                </select>
+              </div>
+              <div class="field field--full">
+                <label for="gift-message">Personalised message</label>
+                <textarea id="gift-message" name="message" rows="3" maxlength="120" required aria-describedby="gift-message-hint gift-message-error"></textarea>
+                <p class="hint" id="gift-message-hint">Printed on the gift tag. Up to 120 characters.</p>
+                <p class="field-error" id="gift-message-error" role="alert"></p>
+              </div>
+              <div class="field field--full">
+                <label for="gift-note">Gift note <span class="optional">(optional, adds ₹49)</span></label>
+                <textarea id="gift-note" name="note" rows="4" maxlength="300" aria-describedby="gift-note-hint"></textarea>
+                <p class="hint" id="gift-note-hint">A longer note, handwritten on a card and placed inside the box. Up to 300 characters.</p>
+              </div>
+            </div>
+          </section>
+
+          <!-- STEP 4: WRAPPING OPTIONS -->
+          <section class="builder-step" data-step="4" aria-labelledby="step-4-title" hidden>
+            <h2 id="step-4-title" tabindex="-1">Choose your wrapping</h2>
+            <p>The first thing they will see.</p>
+            <div class="option-grid" id="wrap-options"></div>
+          </section>
+
+          <!-- STEP 5: GIFT SUMMARY -->
+          <section class="builder-step" data-step="5" aria-labelledby="step-5-title" hidden>
+            <h2 id="step-5-title" tabindex="-1">Your gift summary</h2>
+            <p>Check every detail, then add it to your bag.</p>
+            <div id="gift-summary"></div>
+          </section>
+
+          <p class="builder__error" id="builder-error" role="alert"></p>
+
+          <div class="builder__nav">
+            <button class="button button--outline" type="button" data-action="previous-step">Previous</button>
+            <p class="builder__nav-total">Total <strong data-gift-total>₹0</strong></p>
+            <button class="button button--primary" type="submit" id="builder-next">Next</button>
+          </div>
+        </form>
+
+        <!-- LIVE PREVIEW: gift tag and running total -->
+        <aside class="builder__preview" aria-label="Your gift so far">
+          <div class="gift-tag" id="gift-tag"></div>
+          <div class="preview-list" id="preview-list"></div>
+          <div class="builder__save">
+            <button class="text-link" type="button" data-action="save-gift">Save for later</button>
+            <button class="text-link" type="button" data-action="reset-gift">Start over</button>
+          </div>
+        </aside>
+      </div>
+    </div>
+
+    <!-- Shown after a custom gift has been added to the bag -->
+    <section class="container builder-done" id="builder-done" tabindex="-1" hidden>
+      <img src="assets/icons/box-large.svg" alt="" width="120" height="110">
+      <h2>Your gift is in your bag.</h2>
+      <p>You can review it, or start another one for someone else.</p>
+      <div class="button-row button-row--center">
+        <button class="button button--primary" type="button" data-action="open-bag">View Bag</button>
+        <button class="button button--outline" type="button" data-action="reset-gift">Create Another Gift</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer">
+    <div class="container site-footer__grid">
+      <div class="site-footer__brand">
+        <a href="index.html" aria-label="The Keepsake Studio, home">
+          <img src="assets/logo/logo-full.png" alt="Keepsake Studio. Made personal, kept forever." width="940" height="820" loading="lazy">
+        </a>
+        <ul class="social">
+          <li><a class="icon-button" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram (opens in a new tab)"><img src="assets/icons/instagram.svg" alt="" width="24" height="24"></a></li>
+          <li><a class="icon-button" href="https://www.pinterest.com/" target="_blank" rel="noopener" aria-label="Pinterest (opens in a new tab)"><img src="assets/icons/pinterest.svg" alt="" width="24" height="24"></a></li>
+          <li><a class="icon-button" href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook (opens in a new tab)"><img src="assets/icons/facebook.svg" alt="" width="24" height="24"></a></li>
+        </ul>
+      </div>
+
+      <nav aria-label="Quick links">
+        <h2 class="site-footer__title">Quick links</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html">Shop All</a></li>
+          <li><a href="collections.html">Collections</a></li>
+          <li><a href="create-gift.html">Create Your Gift</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="about.html#faq">FAQs</a></li>
+        </ul>
+      </nav>
+
+      <nav aria-label="Shop categories">
+        <h2 class="site-footer__title">Shop</h2>
+        <ul>
+          <li><a href="shop.html?category=birthday">Birthday Gifts</a></li>
+          <li><a href="shop.html?category=anniversary">Anniversary Gifts</a></li>
+          <li><a href="shop.html?category=friends">Gifts for Friends</a></li>
+          <li><a href="shop.html?category=couples">Gifts for Couples</a></li>
+          <li><a href="shop.html?category=thank-you">Thank You Gifts</a></li>
+          <li><a href="shop.html?category=self-care">Self-Care Gifts</a></li>
+        </ul>
+      </nav>
+
+      <div>
+        <h2 class="site-footer__title">Help and contact</h2>
+        <ul>
+          <li><a href="about.html#contact">Write to us</a></li>
+          <li><a href="mailto:hello@keepsakestudio.example">hello@keepsakestudio.example</a></li>
+          <li><a href="about.html#shipping-policy">Shipping policy</a></li>
+          <li><a href="about.html#return-policy">Return policy</a></li>
+          <li><a href="about.html#privacy-policy">Privacy policy</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="site-footer__bottom">
+      <p class="container">© 2026 The Keepsake Studio. A student project: prices, offers and checkout are for demonstration.</p>
+    </div>
+  </footer>
+</body>
+</html>

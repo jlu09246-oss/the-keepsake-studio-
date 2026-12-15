@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Keepsake Studio | Made personal, kept forever</title>
+  <meta name="description" content="Personalised gifts, curated collections and build-your-own gift boxes from The Keepsake Studio.">
+  <meta name="theme-color" content="#4A2D20">
+  <link rel="icon" type="image/png" href="assets/logo/favicon.png">
+
+  <!-- External stylesheet: the same file is used by all five pages -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- External JavaScript: "defer" waits until the HTML has been read -->
+  <script src="js/script.js" defer></script>
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ========== ANNOUNCEMENT BAR ========== -->
+  <p class="announcement">
+    <span class="announcement__extra">A little something special, just for you.</span>
+    <a href="shop.html">Free shipping on orders above ₹999</a>
+  </p>
+
+  <!-- ========== HEADER AND NAVIGATION ========== -->
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <!-- Logo in the left corner, brand name and tagline beside it -->
+      <a class="brand" href="index.html" aria-label="The Keepsake Studio, home">
+        <img src="assets/logo/logo-mark.png" alt="" width="475" height="338">
+        <span class="brand__text">
+          <span class="brand__name">The Keepsake Studio</span>
+          <span class="brand__tagline">Made personal, kept forever.</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Main">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="shop.html">Shop All</a>
+        <a href="collections.html">Collections</a>
+        <a href="create-gift.html">Create Your Gift</a>
+        <a href="about.html">About Us</a>
+      </nav>
+
+      <div class="site-header__icons">
+        <button class="icon-button" type="button" data-action="open-search" aria-label="Search gifts">
+          <img src="assets/icons/search.svg" alt="" width="24" height="24">
+        </button>
+        <button class="icon-button" type="button" data-action="open-wishlist" aria-label="Open wishlist">
+          <img src="assets/icons/heart.svg" alt="" width="24" height="24">
+          <span class="count" data-count="wishlist" hidden>0</span>
+        </button>
+        <button class="icon-button" type="button" data-action="open-bag" aria-label="Open shopping bag">
+          <img src="assets/icons/bag.svg" alt="" width="24" height="24">
+          <span class="count" data-count="bag" hidden>0</span>
+        </button>
+        <button class="icon-button menu-toggle" type="button" data-action="toggle-menu" aria-expanded="false" aria-controls="main-nav" aria-label="Open menu">
+          <img src="assets/icons/menu.svg" alt="" width="24" height="24">
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+
+    <!-- ========== HERO BANNER ========== -->
+    <section class="hero">
+      <div class="hero__text">
+        <h1>Some gifts are more than <em>just gifts.</em></h1>
+        <p class="lead">Thoughtfully curated and personally created to make every little moment unforgettable.</p>
+        <div class="button-row">
+          <a class="button button--primary" href="shop.html">Shop Gifts</a>
+          <a class="button button--outline" href="create-gift.html">Create Your Own Gift</a>
+        </div>
+      </div>
+      <div class="hero__image">
+        <img src="assets/images/editorial/hero.jpg" alt="A kraft paper gift box tied with blush ribbon and twine, beside a sprig of dried flowers" width="1280" height="1067" fetchpriority="high">
+      </div>
+    </section>
+
+    <!-- ========== SHOP BY CATEGORY ========== -->
+    <section class="section container" aria-labelledby="category-title">
+      <div class="section-head">
+        <h2 id="category-title">What are we celebrating?</h2>
+        <a class="text-link" href="shop.html">Shop all gifts</a>
+      </div>
+      <ul class="category-grid">
+        <li><a class="category-card" href="shop.html?category=birthday">
+          <span class="category-card__image"><img src="assets/images/categories/birthday.jpg" alt="Birthday cake with lit candles" width="640" height="800" loading="lazy"></span>
+          <span class="category-card__name">Birthday Gifts</span></a></li>
+        <li><a class="category-card" href="shop.html?category=anniversary">
+          <span class="category-card__image"><img src="assets/images/categories/anniversary.jpg" alt="Two gold wedding bands resting together" width="640" height="800" loading="lazy"></span>
+          <span class="category-card__name">Anniversary Gifts</span></a></li>
+        <li><a class="category-card" href="shop.html?category=friends">
+          <span class="category-card__image"><img src="assets/images/categories/friends.jpg" alt="Two friends laughing together in a park" width="640" height="800" loading="lazy"></span>
+          <span class="category-card__name">Gifts for Friends</span></a></li>
+        <li><a class="category-card" href="shop.html?category=couples">
+          <span class="category-card__image"><img src="assets/images/categories/couples.jpg" alt="A couple holding hands against a white brick wall" width="640" height="800" loading="lazy"></span>
+          <span class="category-card__name">Gifts for Couples</span></a></li>
+        <li><a class="category-card" href="shop.html?category=thank-you">
+          <span class="category-card__image"><img src="assets/images/categories/thank-you.jpg" alt="Eucalyptus bouquet with a blank note card" width="640" height="800" loading="lazy"></span>
+          <span class="category-card__name">Thank You Gifts</span></a></li>
+        <li><a class="category-card" href="shop.html?category=self-care">
+          <span class="category-card__image"><img src="assets/images/categories/self-care.jpg" alt="Handmade soap bars on soft white linen" width="640" height="800" loading="lazy"></span>
+          <span class="category-card__name">Self-Care Gifts</span></a></li>
+      </ul>
+    </section>
+
+    <!-- ========== BESTSELLERS (cards are added by script.js) ========== -->
+    <section class="section section--white" aria-labelledby="bestseller-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="bestseller-title">Bestsellers</h2>
+          <a class="text-link" href="shop.html?sort=bestselling">View all bestsellers</a>
+        </div>
+        <div class="product-grid product-grid--three" data-products="bestsellers"></div>
+      </div>
+    </section>
+
+    <!-- ========== CREATE YOUR OWN GIFT ========== -->
+    <section class="feature" aria-labelledby="feature-title">
+      <div class="feature__image">
+        <img src="assets/images/editorial/build-your-gift.jpg" alt="Hands holding out a gift wrapped in kraft paper and tied with string" width="1500" height="1000" loading="lazy">
+      </div>
+      <div class="feature__text">
+        <h2 id="feature-title"><span>Your Gift.</span> <span>Your Story.</span> <em>Your Way.</em></h2>
+        <p>Create a gift that feels uniquely yours. Choose your favourite goodies, add personal touches and make every detail special.</p>
+        <a class="button button--light" href="create-gift.html">Build Your Gift</a>
+      </div>
+    </section>
+
+    <!-- ========== NEW ARRIVALS (cards are added by script.js) ========== -->
+    <section class="section container" aria-labelledby="new-title">
+      <div class="section-head">
+        <h2 id="new-title">New arrivals</h2>
+        <a class="button button--outline button--small" href="shop.html?sort=newest">View All</a>
+      </div>
+      <div class="product-grid product-grid--four" data-products="new"></div>
+    </section>
+
+    <!-- ========== SPECIAL OFFERS ========== -->
+    <section class="section section--beige" id="offers" aria-labelledby="offers-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="offers-title">A little extra, from us</h2>
+          <p class="section-head__note">Demo codes. Use one per order.</p>
+        </div>
+        <div class="offer-grid">
+          <article class="offer offer--photo">
+            <img src="assets/images/editorial/birthday-cake.jpg" alt="" width="900" height="600" loading="lazy">
+            <div class="offer__text">
+              <h3><a href="shop.html?category=birthday">Birthday Gift Special</a></h3>
+              <p>15% off every birthday gift in your bag.</p>
+              <button class="coupon" type="button" data-action="apply-coupon" data-code="BIRTHDAY15" aria-label="Use code BIRTHDAY15"><strong>BIRTHDAY15</strong><span>Use code</span></button>
+            </div>
+          </article>
+          <article class="offer offer--photo">
+            <img src="assets/images/categories/friends.jpg" alt="" width="640" height="800" loading="lazy">
+            <div class="offer__text">
+              <h3><a href="shop.html?category=friends">Best Friend Bundle</a></h3>
+              <p>Pick any two gifts for friends and take ₹200 off.</p>
+              <button class="coupon" type="button" data-action="apply-coupon" data-code="BESTIE200" aria-label="Use code BESTIE200"><strong>BESTIE200</strong><span>Use code</span></button>
+            </div>
+          </article>
+          <article class="offer offer--tag">
+            <h3><a href="shop.html">First Order Offer</a></h3>
+            <p>10% off everything, to say hello.</p>
+            <button class="coupon" type="button" data-action="apply-coupon" data-code="FIRST10" aria-label="Use code FIRST10"><strong>FIRST10</strong><span>Use code</span></button>
+          </article>
+          <article class="offer offer--tag">
+            <h3><a href="create-gift.html">Free Personalised Note</a></h3>
+            <p>Your handwritten note (₹49) is on us.</p>
+            <button class="coupon" type="button" data-action="apply-coupon" data-code="FREENOTE" aria-label="Use code FREENOTE"><strong>FREENOTE</strong><span>Use code</span></button>
+          </article>
+          <article class="offer offer--tag">
+            <h3><a href="collections.html?collection=celebration">Festive Gift Collection</a></h3>
+            <p>20% off when your bag crosses ₹2,499.</p>
+            <button class="coupon" type="button" data-action="apply-coupon" data-code="FESTIVE20" aria-label="Use code FESTIVE20"><strong>FESTIVE20</strong><span>Use code</span></button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SHOP BY RELATIONSHIP ========== -->
+    <section class="section container" aria-labelledby="relation-title">
+      <div class="section-head section-head--center">
+        <h2 id="relation-title">Who is it for?</h2>
+      </div>
+      <ul class="relation-grid">
+        <li><a class="relation-card" href="shop.html?for=mom"><img src="assets/images/categories/for-mom.jpg" alt="Mother holding her son by the sea" width="600" height="600" loading="lazy"><span>For Mom</span></a></li>
+        <li><a class="relation-card" href="shop.html?for=dad"><img src="assets/images/categories/for-dad.jpg" alt="Father drawing with his child" width="600" height="600" loading="lazy"><span>For Dad</span></a></li>
+        <li><a class="relation-card" href="shop.html?for=him"><img src="assets/images/categories/for-him.jpg" alt="Man in a scarf looking out to sea" width="600" height="600" loading="lazy"><span>For Him</span></a></li>
+        <li><a class="relation-card" href="shop.html?for=her"><img src="assets/images/categories/for-her.jpg" alt="Woman smiling in a golden field" width="600" height="600" loading="lazy"><span>For Her</span></a></li>
+        <li><a class="relation-card" href="shop.html?for=bestie"><img src="assets/images/categories/for-bestie.jpg" alt="Two friends walking side by side" width="600" height="600" loading="lazy"><span>For Bestie</span></a></li>
+        <li><a class="relation-card" href="shop.html?for=little-ones"><img src="assets/images/categories/for-little-ones.jpg" alt="Girl lifting a teddy bear at sunset" width="600" height="600" loading="lazy"><span>For Little Ones</span></a></li>
+      </ul>
+    </section>
+
+    <!-- ========== HOW IT WORKS ========== -->
+    <section class="section section--white" aria-labelledby="how-title">
+      <div class="container">
+        <div class="section-head section-head--center"><h2 id="how-title">How it works</h2></div>
+        <ol class="steps">
+          <li><span class="steps__number" aria-hidden="true">1</span><h3>Choose</h3><p>Find the perfect gift.</p></li>
+          <li><span class="steps__number" aria-hidden="true">2</span><h3>Personalise</h3><p>Add names, messages and special details.</p></li>
+          <li><span class="steps__number" aria-hidden="true">3</span><h3>Send</h3><p>Make someone’s day.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ========== TESTIMONIALS (demonstration content) ========== -->
+    <section class="section container" aria-labelledby="reviews-title">
+      <div class="section-head">
+        <h2 id="reviews-title">Kind words</h2>
+        <p class="section-head__note">Sample reviews written for this demo, not real customers.</p>
+      </div>
+      <div class="review-grid">
+        <figure class="review review--large">
+          <blockquote>I put our old train ticket in the memory box and had the date engraved on the lid. She keeps it by the bed now.</blockquote>
+          <figcaption>Aarav, on the Memory Box</figcaption>
+        </figure>
+        <figure class="review">
+          <blockquote>The mug came with Papa’s nickname on it. He won’t let anyone else use it.</blockquote>
+          <figcaption>Meher, on the Custom Name Mug</figcaption>
+        </figure>
+        <figure class="review">
+          <blockquote>Building the box myself took ten minutes, and it still felt handmade.</blockquote>
+          <figcaption>Kabir, on Create Your Gift</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ========== NEWSLETTER ========== -->
+    <section class="newsletter" aria-labelledby="newsletter-title">
+      <div class="container newsletter__inner">
+        <div>
+          <h2 id="newsletter-title">Stay close to the little things.</h2>
+          <p>New gifts, quiet offers and ideas for the people you love.</p>
+        </div>
+        <form class="newsletter__form" id="newsletter-form" novalidate>
+          <label for="newsletter-email">Email address</label>
+          <div class="newsletter__row">
+            <input type="email" id="newsletter-email" name="email" placeholder="you@example.com" autocomplete="email" required aria-describedby="newsletter-email-error">
+            <button class="button button--light" type="submit">Subscribe</button>
+          </div>
+          <p class="field-error" id="newsletter-email-error" role="alert"></p>
+          <p class="form-success" role="status" hidden></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer">
+    <div class="container site-footer__grid">
+      <div class="site-footer__brand">
+        <a href="index.html" aria-label="The Keepsake Studio, home">
+          <img src="assets/logo/logo-full.png" alt="Keepsake Studio. Made personal, kept forever." width="940" height="820" loading="lazy">
+        </a>
+        <ul class="social">
+          <li><a class="icon-button" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram (opens in a new tab)"><img src="assets/icons/instagram.svg" alt="" width="24" height="24"></a></li>
+          <li><a class="icon-button" href="https://www.pinterest.com/" target="_blank" rel="noopener" aria-label="Pinterest (opens in a new tab)"><img src="assets/icons/pinterest.svg" alt="" width="24" height="24"></a></li>
+          <li><a class="icon-button" href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook (opens in a new tab)"><img src="assets/icons/facebook.svg" alt="" width="24" height="24"></a></li>
+        </ul>
+      </div>
+
+      <nav aria-label="Quick links">
+        <h2 class="site-footer__title">Quick links</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html">Shop All</a></li>
+          <li><a href="collections.html">Collections</a></li>
+          <li><a href="create-gift.html">Create Your Gift</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="about.html#faq">FAQs</a></li>
+        </ul>
+      </nav>
+
+      <nav aria-label="Shop categories">
+        <h2 class="site-footer__title">Shop</h2>
+        <ul>
+          <li><a href="shop.html?category=birthday">Birthday Gifts</a></li>
+          <li><a href="shop.html?category=anniversary">Anniversary Gifts</a></li>
+          <li><a href="shop.html?category=friends">Gifts for Friends</a></li>
+          <li><a href="shop.html?category=couples">Gifts for Couples</a></li>
+          <li><a href="shop.html?category=thank-you">Thank You Gifts</a></li>
+          <li><a href="shop.html?category=self-care">Self-Care Gifts</a></li>
+        </ul>
+      </nav>
+
+      <div>
+        <h2 class="site-footer__title">Help and contact</h2>
+        <ul>
+          <li><a href="about.html#contact">Write to us</a></li>
+          <li><a href="mailto:hello@keepsakestudio.example">hello@keepsakestudio.example</a></li>
+          <li><a href="about.html#shipping-policy">Shipping policy</a></li>
+          <li><a href="about.html#return-policy">Return policy</a></li>
+          <li><a href="about.html#privacy-policy">Privacy policy</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="site-footer__bottom">
+      <p class="container">© 2026 The Keepsake Studio. A student project: prices, offers and checkout are for demonstration.</p>
+    </div>
+  </footer>
+</body>
+</html>

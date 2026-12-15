@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About and Contact | The Keepsake Studio</title>
+  <meta name="description" content="The story behind The Keepsake Studio, how we make gifts personal, and how to reach us.">
+  <meta name="theme-color" content="#4A2D20">
+  <link rel="icon" type="image/png" href="assets/logo/favicon.png">
+
+  <!-- External stylesheet: the same file is used by all five pages -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- External JavaScript: "defer" waits until the HTML has been read -->
+  <script src="js/script.js" defer></script>
+</head>
+<body data-page="about">
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ========== ANNOUNCEMENT BAR ========== -->
+  <p class="announcement">
+    <span class="announcement__extra">A little something special, just for you.</span>
+    <a href="shop.html">Free shipping on orders above ₹999</a>
+  </p>
+
+  <!-- ========== HEADER AND NAVIGATION ========== -->
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <!-- Logo in the left corner, brand name and tagline beside it -->
+      <a class="brand" href="index.html" aria-label="The Keepsake Studio, home">
+        <img src="assets/logo/logo-mark.png" alt="" width="475" height="338">
+        <span class="brand__text">
+          <span class="brand__name">The Keepsake Studio</span>
+          <span class="brand__tagline">Made personal, kept forever.</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop All</a>
+        <a href="collections.html">Collections</a>
+        <a href="create-gift.html">Create Your Gift</a>
+        <a href="about.html" aria-current="page">About Us</a>
+      </nav>
+
+      <div class="site-header__icons">
+        <button class="icon-button" type="button" data-action="open-search" aria-label="Search gifts">
+          <img src="assets/icons/search.svg" alt="" width="24" height="24">
+        </button>
+        <button class="icon-button" type="button" data-action="open-wishlist" aria-label="Open wishlist">
+          <img src="assets/icons/heart.svg" alt="" width="24" height="24">
+          <span class="count" data-count="wishlist" hidden>0</span>
+        </button>
+        <button class="icon-button" type="button" data-action="open-bag" aria-label="Open shopping bag">
+          <img src="assets/icons/bag.svg" alt="" width="24" height="24">
+          <span class="count" data-count="bag" hidden>0</span>
+        </button>
+        <button class="icon-button menu-toggle" type="button" data-action="toggle-menu" aria-expanded="false" aria-controls="main-nav" aria-label="Open menu">
+          <img src="assets/icons/menu.svg" alt="" width="24" height="24">
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+
+    <!-- ========== ABOUT INTRO ========== -->
+    <section class="about-hero">
+      <img src="assets/images/editorial/about-hero.jpg" alt="White flowers and eucalyptus gathered on a green trunk" width="1400" height="800" fetchpriority="high">
+      <div class="container">
+        <h1>Thoughtful Gifting, <em>Made Personal.</em></h1>
+      </div>
+    </section>
+
+    <!-- ========== OUR STORY ========== -->
+    <section class="section container story" id="our-story" aria-labelledby="story-title">
+      <img class="story__image" src="assets/images/editorial/our-story.jpg" alt="Blush peonies and eucalyptus in a ribbon-tied jar" width="900" height="1125" loading="lazy">
+      <div class="story__text">
+        <h2 id="story-title">Our Story</h2>
+        <p class="story__lead">The Keepsake Studio was created around the idea that gifting is more than simply exchanging presents.</p>
+        <p>It is about expressing emotions, celebrating relationships and preserving little memories through thoughtful details.</p>
+        <p>So we work slowly. We choose pieces worth keeping, add the names and words you give us, and wrap each one as if it were going to someone we know.</p>
+        <a class="button button--primary" href="collections.html">Explore Collections</a>
+      </div>
+    </section>
+
+    <!-- ========== PHILOSOPHY AND WHY PERSONALISED ========== -->
+    <section class="section section--white">
+      <div class="container belief-grid">
+        <article class="belief">
+          <img src="assets/images/editorial/philosophy.jpg" alt="Two people holding hands" width="900" height="600" loading="lazy">
+          <h2>Our Philosophy</h2>
+          <p>A good gift says “I noticed”. It doesn’t need to be large or expensive. It needs one detail that could only belong to the person opening it.</p>
+        </article>
+        <article class="belief">
+          <img src="assets/images/editorial/why-personalised.jpg" alt="Framed wedding photograph with roses and old books" width="900" height="700" loading="lazy">
+          <h2>Why Personalised Gifts?</h2>
+          <p>Most presents are used up or put away. A name, a date or a shared joke turns an object into a memory, and memories are the things people keep.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ========== OUR GIFTING PROCESS ========== -->
+    <section class="section container process" aria-labelledby="process-title">
+      <div>
+        <h2 id="process-title">Our Gifting Process</h2>
+        <ol class="process__list">
+          <li><h3>You tell us who it’s for</h3><p>Pick a gift, or build a box from scratch, and add your words.</p></li>
+          <li><h3>We make it theirs</h3><p>Names are engraved, printed or stitched, then checked against your order.</p></li>
+          <li><h3>We wrap it by hand</h3><p>Paper, ribbon and a tag with your message.</p></li>
+          <li><h3>It finds its way home</h3><p>To your door, or straight to theirs.</p></li>
+        </ol>
+        <a class="button button--outline" href="create-gift.html">Create Your Gift</a>
+      </div>
+      <img src="assets/images/editorial/process.jpg" alt="Hands tying a ribbon around a gift box on a wooden workbench" width="1200" height="800" loading="lazy">
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section class="section section--beige" id="contact" aria-labelledby="contact-title">
+      <div class="container contact">
+        <div>
+          <h2 id="contact-title">Write to us</h2>
+          <p>Planning a surprise, or need help choosing? Tell us about the person and we will suggest something.</p>
+          <dl class="contact__details">
+            <dt>Email</dt><dd><a href="mailto:hello@keepsakestudio.example">hello@keepsakestudio.example</a></dd>
+            <dt>Studio hours</dt><dd>Monday to Saturday, 10 am to 6 pm</dd>
+          </dl>
+          <p class="demo-note"><strong>Demo form.</strong> This is a student project on static hosting. The form checks your details and shows a confirmation, but no message is sent or stored.</p>
+        </div>
+        <form class="form-card form-grid" id="contact-form" novalidate>
+          <div class="field">
+            <label for="contact-name">Full name</label>
+            <input type="text" id="contact-name" name="name" autocomplete="name" required aria-describedby="contact-name-error">
+            <p class="field-error" id="contact-name-error" role="alert"></p>
+          </div>
+          <div class="field">
+            <label for="contact-email">Email address</label>
+            <input type="email" id="contact-email" name="email" autocomplete="email" required aria-describedby="contact-email-error">
+            <p class="field-error" id="contact-email-error" role="alert"></p>
+          </div>
+          <div class="field field--full">
+            <label for="contact-subject">Subject</label>
+            <input type="text" id="contact-subject" name="subject" required aria-describedby="contact-subject-error">
+            <p class="field-error" id="contact-subject-error" role="alert"></p>
+          </div>
+          <div class="field field--full">
+            <label for="contact-message">Message</label>
+            <textarea id="contact-message" name="message" rows="5" minlength="10" required aria-describedby="contact-message-error"></textarea>
+            <p class="field-error" id="contact-message-error" role="alert"></p>
+          </div>
+          <div class="field--full">
+            <button class="button button--primary" type="submit">Submit</button>
+            <p class="form-success" role="status" hidden></p>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- ========== FAQ ACCORDION ========== -->
+    <section class="section container faq" id="faq" aria-labelledby="faq-title">
+      <h2 id="faq-title">Good to know</h2>
+      <div class="faq__list">
+        <div class="faq__item">
+          <h3><button type="button" data-action="toggle-faq" aria-expanded="false" aria-controls="faq-1">How does personalisation work?</button></h3>
+          <div class="faq__answer" id="faq-1"><p>Open any gift and fill in the personalisation options, such as a name, a date or a colour. We use exactly what you type, so check the spelling before you add it to your bag.</p></div>
+        </div>
+        <div class="faq__item">
+          <h3><button type="button" data-action="toggle-faq" aria-expanded="false" aria-controls="faq-2">Can I add a handwritten note?</button></h3>
+          <div class="faq__answer" id="faq-2"><p>Yes. Tick “Add a handwritten note” on any product, or fill in the gift note while building a box. It costs ₹49, or nothing with the code FREENOTE.</p></div>
+        </div>
+        <div class="faq__item">
+          <h3><button type="button" data-action="toggle-faq" aria-expanded="false" aria-controls="faq-3">How long does customisation take?</button></h3>
+          <div class="faq__answer" id="faq-3"><p>Allow 3 to 5 working days before dispatch. Gift boxes without engraving are usually ready sooner.</p></div>
+        </div>
+        <div class="faq__item">
+          <h3><button type="button" data-action="toggle-faq" aria-expanded="false" aria-controls="faq-4">Can I send a gift directly to someone?</button></h3>
+          <div class="faq__answer" id="faq-4"><p>Yes. Enter their address at checkout. We leave prices out of the parcel.</p></div>
+        </div>
+        <div class="faq__item">
+          <h3><button type="button" data-action="toggle-faq" aria-expanded="false" aria-controls="faq-5">What is your return policy?</button></h3>
+          <div class="faq__answer" id="faq-5"><p>Gifts without personalisation can be returned unused within 7 days. Personalised gifts are replaced if they arrive damaged or if we made a mistake.</p></div>
+        </div>
+        <div class="faq__item">
+          <h3><button type="button" data-action="toggle-faq" aria-expanded="false" aria-controls="faq-6">Can I customise my own gift box?</button></h3>
+          <div class="faq__answer" id="faq-6"><p>Yes. Choose a box, fill it, add your message and pick the wrapping on the <a href="create-gift.html">Create Your Gift</a> page. The total updates as you go.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== POLICIES (linked from the footer) ========== -->
+    <section class="section section--white" aria-label="Policies">
+      <div class="container policy-grid">
+        <article id="shipping-policy">
+          <h2>Shipping policy</h2>
+          <p>Shipping is free on orders above ₹999 and ₹79 on smaller orders. Ready-made gifts leave the studio in 1 to 2 days. Personalised gifts take 3 to 5 days before dispatch.</p>
+        </article>
+        <article id="return-policy">
+          <h2>Return policy</h2>
+          <p>Unused gifts without personalisation can be returned within 7 days. Personalised gifts are made for one person, so we replace them only if they arrive damaged or with our error.</p>
+        </article>
+        <article id="privacy-policy">
+          <h2>Privacy policy</h2>
+          <p>Your bag, wishlist, coupon and saved gift are kept in your own browser using localStorage. Nothing is sent to a server. Clear your browser data to remove them.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer">
+    <div class="container site-footer__grid">
+      <div class="site-footer__brand">
+        <a href="index.html" aria-label="The Keepsake Studio, home">
+          <img src="assets/logo/logo-full.png" alt="Keepsake Studio. Made personal, kept forever." width="940" height="820" loading="lazy">
+        </a>
+        <ul class="social">
+          <li><a class="icon-button" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram (opens in a new tab)"><img src="assets/icons/instagram.svg" alt="" width="24" height="24"></a></li>
+          <li><a class="icon-button" href="https://www.pinterest.com/" target="_blank" rel="noopener" aria-label="Pinterest (opens in a new tab)"><img src="assets/icons/pinterest.svg" alt="" width="24" height="24"></a></li>
+          <li><a class="icon-button" href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook (opens in a new tab)"><img src="assets/icons/facebook.svg" alt="" width="24" height="24"></a></li>
+        </ul>
+      </div>
+
+      <nav aria-label="Quick links">
+        <h2 class="site-footer__title">Quick links</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html">Shop All</a></li>
+          <li><a href="collections.html">Collections</a></li>
+          <li><a href="create-gift.html">Create Your Gift</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="about.html#faq">FAQs</a></li>
+        </ul>
+      </nav>
+
+      <nav aria-label="Shop categories">
+        <h2 class="site-footer__title">Shop</h2>
+        <ul>
+          <li><a href="shop.html?category=birthday">Birthday Gifts</a></li>
+          <li><a href="shop.html?category=anniversary">Anniversary Gifts</a></li>
+          <li><a href="shop.html?category=friends">Gifts for Friends</a></li>
+          <li><a href="shop.html?category=couples">Gifts for Couples</a></li>
+          <li><a href="shop.html?category=thank-you">Thank You Gifts</a></li>
+          <li><a href="shop.html?category=self-care">Self-Care Gifts</a></li>
+        </ul>
+      </nav>
+
+      <div>
+        <h2 class="site-footer__title">Help and contact</h2>
+        <ul>
+          <li><a href="about.html#contact">Write to us</a></li>
+          <li><a href="mailto:hello@keepsakestudio.example">hello@keepsakestudio.example</a></li>
+          <li><a href="about.html#shipping-policy">Shipping policy</a></li>
+          <li><a href="about.html#return-policy">Return policy</a></li>
+          <li><a href="about.html#privacy-policy">Privacy policy</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="site-footer__bottom">
+      <p class="container">© 2026 The Keepsake Studio. A student project: prices, offers and checkout are for demonstration.</p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Collections | The Keepsake Studio</title>
+  <meta name="description" content="Six curated gift collections for birthdays, love, memories, celebrations, little joys and self-care.">
+  <meta name="theme-color" content="#4A2D20">
+  <link rel="icon" type="image/png" href="assets/logo/favicon.png">
+
+  <!-- External stylesheet: the same file is used by all five pages -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- External JavaScript: "defer" waits until the HTML has been read -->
+  <script src="js/script.js" defer></script>
+</head>
+<body data-page="collections">
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ========== ANNOUNCEMENT BAR ========== -->
+  <p class="announcement">
+    <span class="announcement__extra">A little something special, just for you.</span>
+    <a href="shop.html">Free shipping on orders above ₹999</a>
+  </p>
+
+  <!-- ========== HEADER AND NAVIGATION ========== -->
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <!-- Logo in the left corner, brand name and tagline beside it -->
+      <a class="brand" href="index.html" aria-label="The Keepsake Studio, home">
+        <img src="assets/logo/logo-mark.png" alt="" width="475" height="338">
+        <span class="brand__text">
+          <span class="brand__name">The Keepsake Studio</span>
+          <span class="brand__tagline">Made personal, kept forever.</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop All</a>
+        <a href="collections.html" aria-current="page">Collections</a>
+        <a href="create-gift.html">Create Your Gift</a>
+        <a href="about.html">About Us</a>
+      </nav>
+
+      <div class="site-header__icons">
+        <button class="icon-button" type="button" data-action="open-search" aria-label="Search gifts">
+          <img src="assets/icons/search.svg" alt="" width="24" height="24">
+        </button>
+        <button class="icon-button" type="button" data-action="open-wishlist" aria-label="Open wishlist">
+          <img src="assets/icons/heart.svg" alt="" width="24" height="24">
+          <span class="count" data-count="wishlist" hidden>0</span>
+        </button>
+        <button class="icon-button" type="button" data-action="open-bag" aria-label="Open shopping bag">
+          <img src="assets/icons/bag.svg" alt="" width="24" height="24">
+          <span class="count" data-count="bag" hidden>0</span>
+        </button>
+        <button class="icon-button menu-toggle" type="button" data-action="toggle-menu" aria-expanded="false" aria-controls="main-nav" aria-label="Open menu">
+          <img src="assets/icons/menu.svg" alt="" width="24" height="24">
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+
+    <!-- ========== ONE COLLECTION AND ITS PRODUCTS ==========
+         Filled by script.js when the address is collections.html?collection=... -->
+    <section id="collection-view" hidden></section>
+
+    <!-- ========== ALL COLLECTIONS ========== -->
+    <div id="collection-list">
+      <header class="page-head container">
+        <h1>Collections, gathered with care.</h1>
+        <p class="lead">Six small edits, each built around a feeling. Start with the moment and the gift will follow.</p>
+      </header>
+
+      <div class="container collection-layout">
+        <article class="collection collection--wide" data-collection="birthday-edit">
+          <a class="collection__image" href="collections.html?collection=birthday-edit" tabindex="-1"><img src="assets/images/collections/birthday-edit.jpg" alt="Gift wrapping on kraft paper with ribbon, bows and scissors" width="1200" height="800"></a>
+          <div class="collection__text">
+            <h2>The Birthday Edit</h2>
+            <p>For candles, confetti and the person who pretends they don’t want a fuss.</p>
+            <a class="button button--outline" href="collections.html?collection=birthday-edit" aria-label="Explore Collection: The Birthday Edit">Explore Collection</a>
+          </div>
+        </article>
+
+        <article class="collection collection--tall" data-collection="love">
+          <a class="collection__image" href="collections.html?collection=love" tabindex="-1"><img src="assets/images/collections/love.jpg" alt="A single rose in a glass vase against a terracotta wall" width="900" height="1125" loading="lazy"></a>
+          <div class="collection__text">
+            <h2>The Love Collection</h2>
+            <p>Quiet, lasting things for the one who knows you best.</p>
+            <a class="button button--outline" href="collections.html?collection=love" aria-label="Explore Collection: The Love Collection">Explore Collection</a>
+          </div>
+        </article>
+
+        <article class="collection collection--offset" data-collection="memory">
+          <a class="collection__image" href="collections.html?collection=memory" tabindex="-1"><img src="assets/images/collections/memory.jpg" alt="Open journal, vintage camera and instant photographs on an old map" width="1200" height="800" loading="lazy"></a>
+          <div class="collection__text">
+            <h2>The Memory Collection</h2>
+            <p>Frames, books and boxes for photographs, ticket stubs and handwritten notes.</p>
+            <a class="button button--outline" href="collections.html?collection=memory" aria-label="Explore Collection: The Memory Collection">Explore Collection</a>
+          </div>
+        </article>
+
+        <article class="collection collection--wide collection--reverse" data-collection="celebration">
+          <a class="collection__image" href="collections.html?collection=celebration" tabindex="-1"><img src="assets/images/collections/celebration.jpg" alt="Friends raising glasses at a long table under string lights" width="1200" height="800" loading="lazy"></a>
+          <div class="collection__text">
+            <h2>The Celebration Edit</h2>
+            <p>Generous gifts for festivals, weddings, promotions and full tables.</p>
+            <a class="button button--outline" href="collections.html?collection=celebration" aria-label="Explore Collection: The Celebration Edit">Explore Collection</a>
+          </div>
+        </article>
+
+        <article class="collection collection--half" data-collection="little-joys">
+          <a class="collection__image" href="collections.html?collection=little-joys" tabindex="-1"><img src="assets/images/collections/little-joys.jpg" alt="Steaming cup of tea beside an open book in morning light" width="1200" height="800" loading="lazy"></a>
+          <div class="collection__text">
+            <h2>The Little Joys Collection</h2>
+            <p>Small gifts for no reason at all. Often the best reason.</p>
+            <a class="button button--outline" href="collections.html?collection=little-joys" aria-label="Explore Collection: The Little Joys Collection">Explore Collection</a>
+          </div>
+        </article>
+
+        <article class="collection collection--half" data-collection="self-care">
+          <a class="collection__image" href="collections.html?collection=self-care" tabindex="-1"><img src="assets/images/collections/self-care.jpg" alt="Rolled towel, candle and bath salts in wooden bowls" width="1200" height="800" loading="lazy"></a>
+          <div class="collection__text">
+            <h2>The Self-Care Collection</h2>
+            <p>Slow evenings, warm water and a candle that burns to the end.</p>
+            <a class="button button--outline" href="collections.html?collection=self-care" aria-label="Explore Collection: The Self-Care Collection">Explore Collection</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer">
+    <div class="container site-footer__grid">
+      <div class="site-footer__brand">
+        <a href="index.html" aria-label="The Keepsake Studio, home">
+          <img src="assets/logo/logo-full.png" alt="Keepsake Studio. Made personal, kept forever." width="940" height="820" loading="lazy">
+        </a>
+        <ul class="social">
+          <li><a class="icon-button" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram (opens in a new tab)"><img src="assets/icons/instagram.svg" alt="" width="24" height="24"></a></li>
+          <li><a class="icon-button" href="https://www.pinterest.com/" target="_blank" rel="noopener" aria-label="Pinterest (opens in a new tab)"><img src="assets/icons/pinterest.svg" alt="" width="24" height="24"></a></li>
+          <li><a class="icon-button" href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook (opens in a new tab)"><img src="assets/icons/facebook.svg" alt="" width="24" height="24"></a></li>
+        </ul>
+      </div>
+
+      <nav aria-label="Quick links">
+        <h2 class="site-footer__title">Quick links</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html">Shop All</a></li>
+          <li><a href="collections.html">Collections</a></li>
+          <li><a href="create-gift.html">Create Your Gift</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="about.html#faq">FAQs</a></li>
+        </ul>
+      </nav>
+
+      <nav aria-label="Shop categories">
+        <h2 class="site-footer__title">Shop</h2>
+        <ul>
+          <li><a href="shop.html?category=birthday">Birthday Gifts</a></li>
+          <li><a href="shop.html?category=anniversary">Anniversary Gifts</a></li>
+          <li><a href="shop.html?category=friends">Gifts for Friends</a></li>
+          <li><a href="shop.html?category=couples">Gifts for Couples</a></li>
+          <li><a href="shop.html?category=thank-you">Thank You Gifts</a></li>
+          <li><a href="shop.html?category=self-care">Self-Care Gifts</a></li>
+        </ul>
+      </nav>
+
+      <div>
+        <h2 class="site-footer__title">Help and contact</h2>
+        <ul>
+          <li><a href="about.html#contact">Write to us</a></li>
+          <li><a href="mailto:hello@keepsakestudio.example">hello@keepsakestudio.example</a></li>
+          <li><a href="about.html#shipping-policy">Shipping policy</a></li>
+          <li><a href="about.html#return-policy">Return policy</a></li>
+          <li><a href="about.html#privacy-policy">Privacy policy</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="site-footer__bottom">
+      <p class="container">© 2026 The Keepsake Studio. A student project: prices, offers and checkout are for demonstration.</p>
+    </div>
+  </footer>
+</body>
+</html>

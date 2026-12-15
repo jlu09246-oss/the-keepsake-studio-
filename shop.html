@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shop All | The Keepsake Studio</title>
+  <meta name="description" content="Browse personalised frames, mugs, hampers, candles and keepsakes. Filter by occasion, price and person.">
+  <meta name="theme-color" content="#4A2D20">
+  <link rel="icon" type="image/png" href="assets/logo/favicon.png">
+
+  <!-- External stylesheet: the same file is used by all five pages -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- External JavaScript: "defer" waits until the HTML has been read -->
+  <script src="js/script.js" defer></script>
+</head>
+<body data-page="shop">
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ========== ANNOUNCEMENT BAR ========== -->
+  <p class="announcement">
+    <span class="announcement__extra">A little something special, just for you.</span>
+    <a href="shop.html">Free shipping on orders above ₹999</a>
+  </p>
+
+  <!-- ========== HEADER AND NAVIGATION ========== -->
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <!-- Logo in the left corner, brand name and tagline beside it -->
+      <a class="brand" href="index.html" aria-label="The Keepsake Studio, home">
+        <img src="assets/logo/logo-mark.png" alt="" width="475" height="338">
+        <span class="brand__text">
+          <span class="brand__name">The Keepsake Studio</span>
+          <span class="brand__tagline">Made personal, kept forever.</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="shop.html" aria-current="page">Shop All</a>
+        <a href="collections.html">Collections</a>
+        <a href="create-gift.html">Create Your Gift</a>
+        <a href="about.html">About Us</a>
+      </nav>
+
+      <div class="site-header__icons">
+        <button class="icon-button" type="button" data-action="open-search" aria-label="Search gifts">
+          <img src="assets/icons/search.svg" alt="" width="24" height="24">
+        </button>
+        <button class="icon-button" type="button" data-action="open-wishlist" aria-label="Open wishlist">
+          <img src="assets/icons/heart.svg" alt="" width="24" height="24">
+          <span class="count" data-count="wishlist" hidden>0</span>
+        </button>
+        <button class="icon-button" type="button" data-action="open-bag" aria-label="Open shopping bag">
+          <img src="assets/icons/bag.svg" alt="" width="24" height="24">
+          <span class="count" data-count="bag" hidden>0</span>
+        </button>
+        <button class="icon-button menu-toggle" type="button" data-action="toggle-menu" aria-expanded="false" aria-controls="main-nav" aria-label="Open menu">
+          <img src="assets/icons/menu.svg" alt="" width="24" height="24">
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+
+    <!-- ========== PRODUCT DETAIL VIEW ==========
+         Filled by script.js when the address is shop.html?product=... -->
+    <section class="container product-detail" id="product-detail" hidden></section>
+
+    <!-- ========== PRODUCT LISTING ========== -->
+    <div id="shop-listing">
+      <header class="page-head container">
+        <h1>Find Something Special.</h1>
+        <p class="lead">Gifts chosen with care and made personal in our studio. Add a name, a date or a few words that only they will understand.</p>
+      </header>
+
+      <div class="container shop-layout">
+        <!-- Filters -->
+        <aside class="filters" aria-label="Filter products">
+          <button class="button button--outline filters__toggle" type="button" data-action="toggle-filters" aria-expanded="false" aria-controls="filter-form">
+            <img src="assets/icons/filter.svg" alt="" width="20" height="20"> Filters
+          </button>
+          <form class="filters__form" id="filter-form">
+            <fieldset>
+              <legend>Category</legend>
+              <label class="choice"><input type="radio" name="category" value="" checked> All gifts</label>
+              <label class="choice"><input type="radio" name="category" value="birthday"> Birthday</label>
+              <label class="choice"><input type="radio" name="category" value="anniversary"> Anniversary</label>
+              <label class="choice"><input type="radio" name="category" value="friends"> For friends</label>
+              <label class="choice"><input type="radio" name="category" value="couples"> For couples</label>
+              <label class="choice"><input type="radio" name="category" value="thank-you"> Thank you</label>
+              <label class="choice"><input type="radio" name="category" value="self-care"> Self-care</label>
+            </fieldset>
+            <fieldset>
+              <legend>Price</legend>
+              <label class="choice"><input type="radio" name="price" value="" checked> Any price</label>
+              <label class="choice"><input type="radio" name="price" value="0-499"> Under ₹500</label>
+              <label class="choice"><input type="radio" name="price" value="500-999"> ₹500 to ₹999</label>
+              <label class="choice"><input type="radio" name="price" value="1000-1499"> ₹1,000 to ₹1,499</label>
+              <label class="choice"><input type="radio" name="price" value="1500-99999"> ₹1,500 and above</label>
+            </fieldset>
+            <div class="field">
+              <label for="filter-for">Who is it for?</label>
+              <select id="filter-for" name="for">
+                <option value="">Anyone</option>
+                <option value="mom">Mom</option>
+                <option value="dad">Dad</option>
+                <option value="him">Him</option>
+                <option value="her">Her</option>
+                <option value="bestie">Bestie</option>
+                <option value="little-ones">Little ones</option>
+              </select>
+            </div>
+            <label class="choice"><input type="checkbox" name="offer" value="1"> On offer only</label>
+            <button class="button button--outline button--small" type="button" data-action="clear-filters">Clear filters</button>
+          </form>
+        </aside>
+
+        <!-- Search, sort and results -->
+        <section aria-labelledby="results-title">
+          <div class="shop-bar">
+            <form class="shop-search" id="shop-search" role="search">
+              <label class="visually-hidden" for="shop-search-input">Search gifts</label>
+              <input type="search" id="shop-search-input" name="search" placeholder="Search mugs, candles, frames" autocomplete="off">
+              <button class="icon-button" type="submit" aria-label="Search"><img src="assets/icons/search.svg" alt="" width="22" height="22"></button>
+            </form>
+            <div class="shop-sort">
+              <label for="sort-select">Sort by</label>
+              <select id="sort-select">
+                <option value="featured">Featured</option>
+                <option value="bestselling">Bestselling</option>
+                <option value="price-low">Price: Low to High</option>
+                <option value="price-high">Price: High to Low</option>
+                <option value="newest">Newest Arrivals</option>
+              </select>
+            </div>
+          </div>
+          <h2 class="results-title" id="results-title" aria-live="polite">All gifts</h2>
+          <div class="product-grid product-grid--shop" id="shop-results"></div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer">
+    <div class="container site-footer__grid">
+      <div class="site-footer__brand">
+        <a href="index.html" aria-label="The Keepsake Studio, home">
+          <img src="assets/logo/logo-full.png" alt="Keepsake Studio. Made personal, kept forever." width="940" height="820" loading="lazy">
+        </a>
+        <ul class="social">
+          <li><a class="icon-button" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram (opens in a new tab)"><img src="assets/icons/instagram.svg" alt="" width="24" height="24"></a></li>
+          <li><a class="icon-button" href="https://www.pinterest.com/" target="_blank" rel="noopener" aria-label="Pinterest (opens in a new tab)"><img src="assets/icons/pinterest.svg" alt="" width="24" height="24"></a></li>
+          <li><a class="icon-button" href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook (opens in a new tab)"><img src="assets/icons/facebook.svg" alt="" width="24" height="24"></a></li>
+        </ul>
+      </div>
+
+      <nav aria-label="Quick links">
+        <h2 class="site-footer__title">Quick links</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html">Shop All</a></li>
+          <li><a href="collections.html">Collections</a></li>
+          <li><a href="create-gift.html">Create Your Gift</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="about.html#faq">FAQs</a></li>
+        </ul>
+      </nav>
+
+      <nav aria-label="Shop categories">
+        <h2 class="site-footer__title">Shop</h2>
+        <ul>
+          <li><a href="shop.html?category=birthday">Birthday Gifts</a></li>
+          <li><a href="shop.html?category=anniversary">Anniversary Gifts</a></li>
+          <li><a href="shop.html?category=friends">Gifts for Friends</a></li>
+          <li><a href="shop.html?category=couples">Gifts for Couples</a></li>
+          <li><a href="shop.html?category=thank-you">Thank You Gifts</a></li>
+          <li><a href="shop.html?category=self-care">Self-Care Gifts</a></li>
+        </ul>
+      </nav>
+
+      <div>
+        <h2 class="site-footer__title">Help and contact</h2>
+        <ul>
+          <li><a href="about.html#contact">Write to us</a></li>
+          <li><a href="mailto:hello@keepsakestudio.example">hello@keepsakestudio.example</a></li>
+          <li><a href="about.html#shipping-policy">Shipping policy</a></li>
+          <li><a href="about.html#return-policy">Return policy</a></li>
+          <li><a href="about.html#privacy-policy">Privacy policy</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="site-footer__bottom">
+      <p class="container">© 2026 The Keepsake Studio. A student project: prices, offers and checkout are for demonstration.</p>
+    </div>
+  </footer>
+</body>
+</html>
